@@ -122,6 +122,20 @@ Avoid long paths and OneDrive directories (Windows path-length issues).
 
 
 
+### 🧩 How to Download this Project in Your System?
+
+
+
+Install Git in your system and clone this repository:
+
+* Go to the desired location where you want this project to be downloaded
+* Open Git Bash
+* Clone the repository: *git clone (this\_repo\_url).git*
+* Hit enter -> Project is cloned successfully
+* Open this project folder in VS Code
+
+
+
 ### 🛠️ Setup Instructions - Windows
 
 
